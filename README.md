@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f093fb&height=200&section=header&text=Daniel%20Tornero&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20Developer%20%7C%20Backend-Focused&descAlignY=55&descAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f093fb&height=200&section=header&text=Daniel%20Tornero&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%2C%20Full-Stack%20%26%20Applied%20AI%2FML&descAlignY=55&descAlign=50" />
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Building+intelligent+systems;From+idea+to+deployment;AI+%7C+Backend+%7C+Cloud+%7C+Game+Dev" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&multiline=true&width=650&height=100&lines=Building+production+systems+%26+AI;From+microservices+to+neural+nets;Backend+%7C+Full-Stack+%7C+Mobile+%7C+AI%2FML" alt="Typing SVG" /></a>
 </p>
 
 <br>
@@ -20,7 +20,20 @@
 
 ## About me
 
-I'm a Software Engineer specializing in backend systems and AI/LLM integration, currently in my 7th semester at UABC. I've built and deployed production systems integrating Google Gemini API, OpenAI Whisper, and custom LLM workflows. I have 257 certified hours in AI (Guayerd & IBM SkillsBuild, 2024) and presented research at a postgraduate seminar at Instituto Tecnológico de Tijuana (2026).
+Software Engineer working across **distributed backend systems, full-stack web/mobile apps, and applied AI/ML**, currently in my **8th semester of Software Engineering at UABC**. Certified in AI (257 hrs, Guayerd & IBM SkillsBuild), NASA Space Apps Challenge *Galactic Problem Solver* (2025), and speaker at the Postgraduate Seminar in Engineering Sciences at TecNM Tijuana (2026).
+
+---
+
+## Experience
+
+**Software Engineer — G-Global** &nbsp;·&nbsp; *Tijuana, B.C. · 2026 – Present*
+
+Building production features across an enterprise Warehouse Management System (WMS) supporting US/Mexico 3PL & logistics operations:
+- Backend services across **25+ Node.js/TypeScript microservices** (Moleculer, NATS, MongoDB transactions, Redis distributed locks, Socket.IO real-time updates)
+- Production web modules in **React.js, Redux & Material-UI** across internal and client portals
+- Operational mobile features in a **Flutter (BLoC)** handheld scanner app, backed by Jest/Flutter tests and Docker Compose
+
+**Stack:** `Node.js` `TypeScript` `Moleculer` `NATS` `MongoDB` `Redis` `React.js` `Flutter` `Docker` `Socket.IO`
 
 ---
 
@@ -30,34 +43,41 @@ I'm a Software Engineer specializing in backend systems and AI/LLM integration, 
 <tr>
 <td valign="top" width="33%">
 
-### Languages
+### Languages & Mobile
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 </td>
 <td valign="top" width="33%">
 
 ### Frameworks & AI
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Discord.py](https://img.shields.io/badge/Discord.py-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
 </td>
 <td valign="top" width="33%">
 
-### DevOps & Cloud
+### Data, Messaging & DevOps
 
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -254,9 +274,6 @@ Self-updating full-stack developer portfolio platform powered by a custom PyTorc
 
 **[Mendix Rapid Developer Certification](https://drive.google.com/file/d/1GiASIiPTdZGVrDthD-4XAdEgZ_tRic2q/view?usp=sharing)** | Mendix · 2025  
 Official low-code development certification | Cert. No. 92922
-
-**TensorFlow Developer Professional Certificate** | DeepLearning.AI / Coursera · 2026  
-In progress — covers neural networks, CNNs, NLP, and time series with TensorFlow
 
 ---
 
